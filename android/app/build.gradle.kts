@@ -13,10 +13,9 @@ android {
         applicationId = "gr.morningreader"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "0.3.0"
-        // Κενό μέχρι να ανέβει το repo· ορίζεται και μέσα από τις Ρυθμίσεις.
-        // ./gradlew assembleDebug -PfeedUrl=https://raw.githubusercontent.com/<user>/morning-reader/main/data/articles.json
+        versionCode = 4
+        versionName = "0.4.0"
+        // Ορίζεται στο gradle.properties· αλλάζει και μέσα από τις Ρυθμίσεις.
         val feedUrl = (project.findProperty("feedUrl") as String?).orEmpty()
         buildConfigField("String", "FEED_URL", "\"$feedUrl\"")
     }

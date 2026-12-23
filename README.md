@@ -19,5 +19,5 @@ Android εφαρμογή (Kotlin, Compose, Room, AlarmManager, WorkManager) με
     cp data/articles.json android/app/src/main/assets/   # αντίγραφο για πρώτη εκκίνηση
     cd android && ./gradlew assembleDebug testDebugUnitTest
 
-Για αυτόματη ενημέρωση των Capital/Mononews, χτίσε με `-PfeedUrl=<raw URL του data/articles.json>`
-ή βάλε τη διεύθυνση στις Ρυθμίσεις της εφαρμογής.
+Η διεύθυνση του `data/articles.json` ορίζεται στο `android/gradle.properties` (`feedUrl`)
+και αλλάζει και από τις Ρυθμίσεις της εφαρμογής.
