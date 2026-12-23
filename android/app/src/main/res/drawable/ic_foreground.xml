@@ -1,0 +1,22 @@
+<!-- Ανοιχτή εφημερίδα -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.94" android:scaleY="0.94">
+        <path android:fillColor="#FFF8E8" android:pathData="M54,37C47,32 37,31 27,33V73C37,71 47,72 54,77Z" />
+        <path android:fillColor="#F0E2C4" android:pathData="M54,37C61,32 71,31 81,33V73C71,71 61,72 54,77Z" />
+        <path android:fillColor="#33472F" android:pathData="M31,38h19v4h-19z" />
+        <path android:fillColor="#7C8F45" android:pathData="M31,45h19v11h-19z" />
+        <path android:fillColor="#33472F" android:pathData="M53.4,37h1.2v40h-1.2z" />
+        <path android:fillColor="#7C8F45" android:pathData="M58,57h8.5v9h-8.5z" />
+        <path android:fillColor="#A08B70" android:pathData="M31,59h19v2.2h-19z" />
+        <path android:fillColor="#A08B70" android:pathData="M31,63h19v2.2h-19z" />
+        <path android:fillColor="#A08B70" android:pathData="M58,38.5h19v2.2h-19z" />
+        <path android:fillColor="#A08B70" android:pathData="M58,43h19v2.2h-19z" />
+        <path android:fillColor="#A08B70" android:pathData="M58,47.5h19v2.2h-19z" />
+        <path android:fillColor="#A08B70" android:pathData="M58,52h19v2.2h-19z" />
+        <path android:fillColor="#A08B70" android:pathData="M68.5,57h8.5v2.2h-8.5z" />
+        <path android:fillColor="#A08B70" android:pathData="M68.5,61h8.5v2.2h-8.5z" />
+        <path android:fillColor="#A08B70" android:pathData="M68.5,64.5h8.5v2.2h-8.5z" />
+    </group>
+</vector>

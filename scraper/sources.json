@@ -1,0 +1,107 @@
+[
+ {
+  "id": "capital",
+  "name": "Capital.gr",
+  "home": "https://www.capital.gr/",
+  "authors": [
+   "Μανόλης Καψής",
+   "Άγης Βερούτης",
+   "Λέανδρος Ρακιντζής",
+   "Θάνος Τζήμερος",
+   "Χρήστος Χωμενίδης",
+   "Ηλίας Παπαγεωργιάδης",
+   "Γεώργιος Ι. Μάτσος",
+   "Γιάννης Πανούσης",
+   "Ηλίας Ψυχογιός",
+   "Γιώργος Ι. Κωστούλας"
+  ],
+  "pages": {
+   "Μανόλης Καψής": "/tag/manolis-kapsis",
+   "Άγης Βερούτης": "/o-agis-beroutis-grafei",
+   "Λέανδρος Ρακιντζής": "/tag/leandros-rakintzis",
+   "Θάνος Τζήμερος": "/tag/thanos-tzimeros",
+   "Χρήστος Χωμενίδης": "/xristos-xomenidis",
+   "Ηλίας Παπαγεωργιάδης": "/tag/ilias-papageorgiadis",
+   "Γεώργιος Ι. Μάτσος": "/tag/georgios-matsos",
+   "Γιάννης Πανούσης": "/tag/giannis-panousis",
+   "Ηλίας Ψυχογιός": "/tag/ilias-psuxogios",
+   "Γιώργος Ι. Κωστούλας": "/tag/giorgos-kostoulas"
+  }
+ },
+ {
+  "id": "liberal",
+  "name": "Liberal.gr",
+  "home": "https://www.liberal.gr/",
+  "authors": [
+   "Θανάσης Μαυρίδης",
+   "Κώστας Στούπας",
+   "Γιώργος Βουλγαράκης",
+   "Σάκης Μουμτζής",
+   "Αλέξανδρος Σκούρας",
+   "Ζαχαρίας Ζούπης"
+  ],
+  "news": {
+   "site": "liberal.gr",
+   "midnightOnly": true
+  },
+  "openPage": {
+   "Θανάσης Μαυρίδης": "https://www.liberal.gr/katigories/apopsi"
+  }
+ },
+ {
+  "id": "mononews",
+  "name": "Mononews.gr",
+  "home": "https://www.mononews.gr/",
+  "authors": [
+   "The Wiseman",
+   "ROOM 301",
+   "Αντώνης Κεφαλάς",
+   "Λώρη Κέζα"
+  ],
+  "categories": {
+   "The Wiseman": "/category/oikonomia/thewiseman",
+   "ROOM 301": "/category/politics/room-301"
+  },
+  "columns": "/category/politics/columns-the-politic"
+ },
+ {
+  "id": "kathimerini",
+  "name": "Καθημερινή",
+  "home": "https://www.kathimerini.gr/",
+  "authors": [
+   "Αλέξης Παπαχελάς",
+   "Τάκης Θεοδωρόπουλος",
+   "Μιχάλης Τσιντσίνης",
+   "Κώστας Ιορδανίδης",
+   "Αθανάσιος Έλλις",
+   "Νίκος Κωνσταντάρας",
+   "Παντελής Μπουκάλας",
+   "Τασούλα Καραϊσκάκη",
+   "Ανδρέας Δρυμιώτης",
+   "Μαρία Κατσουνάκη",
+   "Νότης Παπαδόπουλος",
+   "Κώστας Λεονταρίδης",
+   "Ηλίας Μαγκλίνης",
+   "Ξένια Κουναλάκη",
+   "Παναγιώτης Λάμψιας",
+   "Σάκης Μουμτζής",
+   "Κώστας Καλλίτσης",
+   "Άρης Αλεξανδρής",
+   "Θοδωρής Γεωργακόπουλος",
+   "Στάθης Ν. Καλύβας",
+   "Δώρα Αντωνίου",
+   "Γιούλη Επτακοίλη",
+   "Ελεάννα Βλαστού",
+   "Αριστείδης Χατζής",
+   "Χαρίδημος Τσούκας",
+   "Βίβιαν Στεργίου"
+  ],
+  "news": {
+   "site": "kathimerini.gr/opinion",
+   "midnightOnly": false
+  },
+  "openPage": {
+   "Νότης Παπαδόπουλος": "https://www.kathimerini.gr/opinion/"
+  }
+ }
+]

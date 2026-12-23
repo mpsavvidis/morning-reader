@@ -1,0 +1,6 @@
+<resources>
+    <!-- Σταθερό θέμα: δεν ακολουθεί το σκούρο θέμα του κινητού. -->
+    <style name="Theme.MorningReader" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/frame</item>
+    </style>
+</resources>

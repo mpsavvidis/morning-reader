@@ -1,0 +1,26 @@
+name: Συλλογή άρθρων
+on:
+  workflow_dispatch:
+  schedule:
+    # Πριν από 06:00, 08:00, 12:00 Αθήνας. Το cron είναι UTC, γι' αυτό καλύπτονται
+    # και η χειμερινή (UTC+2) και η θερινή ώρα (UTC+3). Το GitHub μπορεί να καθυστερήσει.
+    - cron: "17 2,3,4,5,8,9 * * *"
+permissions:
+  contents: write
+concurrency: scrape
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r scraper/requirements.txt
+      - run: python scraper/scrape.py data/articles.json
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/articles.json
+          git diff --cached --quiet || { git commit -m "Ενημέρωση άρθρων"; git pull --rebase; git push; }

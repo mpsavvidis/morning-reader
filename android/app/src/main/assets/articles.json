@@ -1,0 +1,283 @@
+{
+ "generatedAt": "2026-12-23T19:40:54+02:00",
+ "sources": [
+  {
+   "id": "capital",
+   "name": "Capital.gr",
+   "home": "https://www.capital.gr/",
+   "authors": [
+    {
+     "name": "Μανόλης Καψής",
+     "article": {
+      "title": "Ενός Κοντολέοντος \"μύρια\" έπονται",
+      "url": "https://www.capital.gr/arthra/4037714/enos-kontoleontos-muria-epontai/",
+      "publishedAt": "2026-12-23T00:05:00+02:00"
+     }
+    },
+    {
+     "name": "Άγης Βερούτης",
+     "article": {
+      "title": "Γιατί να σου κάνει αύξηση ο εργοδότης σου;",
+      "url": "https://www.capital.gr/o-agis-beroutis-grafei/4037741/giati-na-sou-kanei-auxisi-o-ergodotis-sou/",
+      "publishedAt": "2026-12-23T00:01:00+02:00"
+     }
+    },
+    {
+     "name": "Λέανδρος Ρακιντζής",
+     "article": {
+      "title": "Το φαινόμενο του μιθριδατισμού στη χώρα μας",
+      "url": "https://www.capital.gr/me-apopsi/4036650/to-fainomeno-tou-mithridatismou-sti-xora-mas/",
+      "publishedAt": "2026-12-22T00:04:00+02:00"
+     }
+    },
+    {
+     "name": "Θάνος Τζήμερος",
+     "article": {
+      "title": "Ποιος θα προστατεύσει τη δημοκρατία από τους προστάτες της;",
+      "url": "https://www.capital.gr/arthra/4037457/poios-tha-prostateusei-ti-dimokratia-apo-tous-prostates-tis/",
+      "publishedAt": "2026-12-22T00:05:00+02:00"
+     }
+    },
+    {
+     "name": "Χρήστος Χωμενίδης",
+     "article": {
+      "title": "Κορίτσια αετοί, αγόρια ποντικοί",
+      "url": "https://www.capital.gr/xristos-xomenidis/4037265/koritsia-aetoi-agoria-pontikoi/",
+      "publishedAt": "2026-12-21T00:05:00+02:00"
+     }
+    },
+    {
+     "name": "Ηλίας Παπαγεωργιάδης",
+     "article": {
+      "title": "Μήπως γίνεται και αλλιώς; Χαμηλότερη φορολογία = Ευκολότερη είσπραξη φόρων, λιγότεροι φτωχοί, μεγαλύτερο ΑΕΠ",
+      "url": "https://www.capital.gr/me-apopsi/4037314/mipos-ginetai-kai-allios-xamiloteri-forologia-eukoloteri-eispraxi-foron-ligoteroi-ftoxoi-megalutero-aep/",
+      "publishedAt": "2026-12-22T00:03:00+02:00"
+     }
+    },
+    {
+     "name": "Γεώργιος Ι. Μάτσος",
+     "article": {
+      "title": "Πώς η κυβέρνηση αυτοπαγιδεύτηκε νομικά με την κατάθεση Κοντολέοντα",
+      "url": "https://www.capital.gr/me-apopsi/4037469/pos-i-kubernisi-autopagideutike-nomika-me-tin-katathesi-kontoleonta/",
+      "publishedAt": "2026-12-22T00:02:00+02:00"
+     }
+    },
+    {
+     "name": "Γιάννης Πανούσης",
+     "article": {
+      "title": "Και του χρόνου...τα ίδια;",
+      "url": "https://www.capital.gr/me-apopsi/4037275/kai-tou-xronouta-idia/",
+      "publishedAt": "2026-12-22T00:05:00+02:00"
+     }
+    },
+    {
+     "name": "Ηλίας Ψυχογιός",
+     "article": {
+      "title": "Μία οφειλόμενη απάντηση στον Michael Ellis",
+      "url": "https://www.capital.gr/me-apopsi/4036523/mia-ofeilomeni-apantisi-ston-michael-ellis/",
+      "publishedAt": "2026-12-17T00:04:00+02:00"
+     }
+    },
+    {
+     "name": "Γιώργος Ι. Κωστούλας",
+     "article": {
+      "title": "Warren Buffett: Παλαιομοδίτης σε όλα του. Ένα πορτρέτο του δέκα σημείων",
+      "url": "https://www.capital.gr/me-apopsi/4033810/warren-buffett-palaiomoditis-se-ola-tou-ena-portreto-tou-deka-simeion/",
+      "publishedAt": "2026-12-04T00:04:00+02:00"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liberal",
+   "name": "Liberal.gr",
+   "home": "https://www.liberal.gr/",
+   "authors": [
+    {
+     "name": "Θανάσης Μαυρίδης",
+     "article": null,
+     "page": "https://www.liberal.gr/katigories/apopsi"
+    },
+    {
+     "name": "Κώστας Στούπας",
+     "article": null
+    },
+    {
+     "name": "Γιώργος Βουλγαράκης",
+     "article": null
+    },
+    {
+     "name": "Σάκης Μουμτζής",
+     "article": null
+    },
+    {
+     "name": "Αλέξανδρος Σκούρας",
+     "article": null
+    },
+    {
+     "name": "Ζαχαρίας Ζούπης",
+     "article": null
+    }
+   ],
+   "news": {
+    "site": "liberal.gr",
+    "midnightOnly": true
+   }
+  },
+  {
+   "id": "mononews",
+   "name": "Mononews.gr",
+   "home": "https://www.mononews.gr/",
+   "authors": [
+    {
+     "name": "The Wiseman",
+     "article": {
+      "title": "Ο Ντίλιαν, ο Δημητριάδης και οι μετοχές, το ράλι της Cenergy, τα περίεργα της ΜΕΤΚΑ, η BlackRock στην Πειραιώς, οι εκλογές στις 7 Μαρτίου και η κατασκοπεία",
+      "url": "https://www.mononews.gr/oikonomia/thewiseman/to-politiko-skaki-o-ntilian-o-dimitriadis-kai-oi-metoches-to-rali-tis-cenergy-ta-perierga-tis-metka-oi-metoches-tis-grivalia-oi-ekloges-stis-7-martiou-kai-i-kataskopeia",
+      "publishedAt": "2026-12-23T00:00:12+02:00"
+     }
+    },
+    {
+     "name": "ROOM 301",
+     "article": {
+      "title": "Η ξεφτίλα με τη δίκη σε κοινή θέα, οι φήμες για Δεμίρη και η οργή ΚΜ, η κατάθεση του Greg και ο viral Χριστοδουλίδης",
+      "url": "https://www.mononews.gr/politics/room-301/i-xeftila-me-diki-se-koini-thea-oi-fimes-gia-demiri-kai-i-orgi-km-i-katathesi-tou-greg-kai-o-viral-christodoulidis",
+      "publishedAt": "2026-12-23T00:00:05+02:00"
+     }
+    },
+    {
+     "name": "Αντώνης Κεφαλάς",
+     "article": {
+      "title": "Τσίπρας, Ανδρουλάκης και δημοκρατική ανευθυνότητα",
+      "url": "https://www.mononews.gr/politics/columns-the-politic/tsipras-androulakis-kai-dimokratiki-anefthynotita",
+      "publishedAt": "2026-12-23T00:00:49+02:00"
+     }
+    },
+    {
+     "name": "Λώρη Κέζα",
+     "article": {
+      "title": "Όλα τα σενάρια είναι πιθανά",
+      "url": "https://www.mononews.gr/politics/columns-the-politic/ola-ta-senaria-einai-pithana",
+      "publishedAt": "2026-12-22T00:00:17+02:00"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kathimerini",
+   "name": "Καθημερινή",
+   "home": "https://www.kathimerini.gr/",
+   "authors": [
+    {
+     "name": "Αλέξης Παπαχελάς",
+     "article": null
+    },
+    {
+     "name": "Τάκης Θεοδωρόπουλος",
+     "article": null
+    },
+    {
+     "name": "Μιχάλης Τσιντσίνης",
+     "article": null
+    },
+    {
+     "name": "Κώστας Ιορδανίδης",
+     "article": null
+    },
+    {
+     "name": "Αθανάσιος Έλλις",
+     "article": null
+    },
+    {
+     "name": "Νίκος Κωνσταντάρας",
+     "article": null
+    },
+    {
+     "name": "Παντελής Μπουκάλας",
+     "article": null
+    },
+    {
+     "name": "Τασούλα Καραϊσκάκη",
+     "article": null
+    },
+    {
+     "name": "Ανδρέας Δρυμιώτης",
+     "article": null
+    },
+    {
+     "name": "Μαρία Κατσουνάκη",
+     "article": null
+    },
+    {
+     "name": "Νότης Παπαδόπουλος",
+     "article": null,
+     "page": "https://www.kathimerini.gr/opinion/"
+    },
+    {
+     "name": "Κώστας Λεονταρίδης",
+     "article": null
+    },
+    {
+     "name": "Ηλίας Μαγκλίνης",
+     "article": null
+    },
+    {
+     "name": "Ξένια Κουναλάκη",
+     "article": null
+    },
+    {
+     "name": "Παναγιώτης Λάμψιας",
+     "article": null
+    },
+    {
+     "name": "Σάκης Μουμτζής",
+     "article": null
+    },
+    {
+     "name": "Κώστας Καλλίτσης",
+     "article": null
+    },
+    {
+     "name": "Άρης Αλεξανδρής",
+     "article": null
+    },
+    {
+     "name": "Θοδωρής Γεωργακόπουλος",
+     "article": null
+    },
+    {
+     "name": "Στάθης Ν. Καλύβας",
+     "article": null
+    },
+    {
+     "name": "Δώρα Αντωνίου",
+     "article": null
+    },
+    {
+     "name": "Γιούλη Επτακοίλη",
+     "article": null
+    },
+    {
+     "name": "Ελεάννα Βλαστού",
+     "article": null
+    },
+    {
+     "name": "Αριστείδης Χατζής",
+     "article": null
+    },
+    {
+     "name": "Χαρίδημος Τσούκας",
+     "article": null
+    },
+    {
+     "name": "Βίβιαν Στεργίου",
+     "article": null
+    }
+   ],
+   "news": {
+    "site": "kathimerini.gr/opinion",
+    "midnightOnly": false
+   }
+  }
+ ]
+}
